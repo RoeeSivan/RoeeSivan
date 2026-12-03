@@ -114,10 +114,12 @@ full-stack product work, or applied ML.
 
 Merged contributions to projects maintained by other teams.
 
-**[wagtail/wagtail](https://github.com/wagtail/wagtail)** · Django CMS · ★ 20.7k
+**[wagtail/wagtail](https://github.com/wagtail/wagtail)** · Django CMS · ★ 20.8k
 - [#14744](https://github.com/wagtail/wagtail/pull/14744) Allow scoping Stimulus queryController to a root element · Oct 2026
 
 **[suitenumerique/docs](https://github.com/suitenumerique/docs)** · Real-time collaborative editor, part of France's La Suite numérique · ★ 17k
+- [#3084](https://github.com/suitenumerique/docs/pull/3084) Label the pods of the backend cronjobs · Dec 2026
+- [#3083](https://github.com/suitenumerique/docs/pull/3083) Honour NUM\_PROXIES in the AI user rate limit · Dec 2026
 - [#3082](https://github.com/suitenumerique/docs/pull/3082) Send the AI bot name untranslated in the config · Dec 2026
 - [#3054](https://github.com/suitenumerique/docs/pull/3054) Show the inherited link role in the doc header · Nov 2026
 - [#3053](https://github.com/suitenumerique/docs/pull/3053) Post the preview comment once a conflicting PR is fixed · Nov 2026
@@ -133,6 +135,9 @@ Merged contributions to projects maintained by other teams.
 - [#2775](https://github.com/suitenumerique/docs/pull/2775) Replace outdated AGPL mentions of BlockNote XL packages · Oct 2026
 - [#2771](https://github.com/suitenumerique/docs/pull/2771) Keep login and logout out of the service worker cache · Oct 2026
 
+**[llm-d/llm-d](https://github.com/llm-d/llm-d)** · State of the art inference performance with modern accelerators on Kubernetes · ★ 5.4k
+- [#3064](https://github.com/llm-d/llm-d/pull/3064) Accept the empty bash fence the guide template documents · Dec 2026
+
 **[suitenumerique/meet](https://github.com/suitenumerique/meet)** · Video conferencing on LiveKit, part of France's La Suite numérique · ★ 2.5k
 - [#1918](https://github.com/suitenumerique/meet/pull/1918) Improve the feedback page accessibility · Nov 2026
 - [#1916](https://github.com/suitenumerique/meet/pull/1916) Close the invite dialog with the Escape key · Nov 2026
@@ -146,7 +151,7 @@ Merged contributions to projects maintained by other teams.
 - [#1938](https://github.com/hasadna/open-bus-map-search/pull/1938) Show a loading text instead of "No options" while selector options load · Nov 2026
 - [#1921](https://github.com/hasadna/open-bus-map-search/pull/1921) Keep typed digits in the date field when the date is out of range · Oct 2026
 
-<sub>24 merged pull requests across 4 projects · [All of them on GitHub →](https://github.com/search?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3ARoeeSivan%20-user%3ARoeeSivan&type=pullrequests)</sub>
+<sub>27 merged pull requests across 5 projects · [All of them on GitHub →](https://github.com/search?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3ARoeeSivan%20-user%3ARoeeSivan&type=pullrequests)</sub>
 <!-- OSS:END -->
 
 ---
