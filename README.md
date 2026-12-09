@@ -114,7 +114,7 @@ full-stack product work, or applied ML.
 
 Merged contributions to projects maintained by other teams.
 
-**[wagtail/wagtail](https://github.com/wagtail/wagtail)** · Django CMS · ★ 20.8k
+**[wagtail/wagtail](https://github.com/wagtail/wagtail)** · Django CMS · ★ 20.7k
 - [#14744](https://github.com/wagtail/wagtail/pull/14744) Allow scoping Stimulus queryController to a root element · Oct 2026
 
 **[suitenumerique/docs](https://github.com/suitenumerique/docs)** · Real-time collaborative editor, part of France's La Suite numérique · ★ 17k
@@ -141,6 +141,8 @@ Merged contributions to projects maintained by other teams.
 - [#3064](https://github.com/llm-d/llm-d/pull/3064) Accept the empty bash fence the guide template documents · Dec 2026
 
 **[suitenumerique/meet](https://github.com/suitenumerique/meet)** · Video conferencing on LiveKit, part of France's La Suite numérique · ★ 2.5k
+- [#2008](https://github.com/suitenumerique/meet/pull/2008) Announce the recording waiting-for-tracks message · Dec 2026
+- [#2006](https://github.com/suitenumerique/meet/pull/2006) Announce the full screen share warning · Dec 2026
 - [#1918](https://github.com/suitenumerique/meet/pull/1918) Improve the feedback page accessibility · Nov 2026
 - [#1916](https://github.com/suitenumerique/meet/pull/1916) Close the invite dialog with the Escape key · Nov 2026
 - [#1816](https://github.com/suitenumerique/meet/pull/1816) Announce the microphone turning off on shortcut · Oct 2026
@@ -153,7 +155,7 @@ Merged contributions to projects maintained by other teams.
 - [#1938](https://github.com/hasadna/open-bus-map-search/pull/1938) Show a loading text instead of "No options" while selector options load · Nov 2026
 - [#1921](https://github.com/hasadna/open-bus-map-search/pull/1921) Keep typed digits in the date field when the date is out of range · Oct 2026
 
-<sub>29 merged pull requests across 5 projects · [All of them on GitHub →](https://github.com/search?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3ARoeeSivan%20-user%3ARoeeSivan&type=pullrequests)</sub>
+<sub>31 merged pull requests across 5 projects · [All of them on GitHub →](https://github.com/search?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3ARoeeSivan%20-user%3ARoeeSivan&type=pullrequests)</sub>
 <!-- OSS:END -->
 
 ---
