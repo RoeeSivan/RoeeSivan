@@ -150,12 +150,15 @@ Merged contributions to projects maintained by other teams.
 - [#1806](https://github.com/suitenumerique/meet/pull/1806) Silence gitlint regex-style deprecation warning · Oct 2026
 - [#1804](https://github.com/suitenumerique/meet/pull/1804) Keep the admin panel in place when changing a setting · Oct 2026
 
+**[llm-d/llm-d-router](https://github.com/llm-d/llm-d-router)** · llm-d Router · ★ 506
+- [#4956](https://github.com/llm-d/llm-d-router/pull/4956) Apply proxyURL on multicluster metrics source · Dec 2026
+
 **[hasadna/open-bus-map-search](https://github.com/hasadna/open-bus-map-search)** · The purpose of the site is to improve the quality of public transportation in Israel by providing reliable information to journalists, citizens, transportation companies, and government officials in Israel. · ★ 103
 - [#1936](https://github.com/hasadna/open-bus-map-search/pull/1936) Allow the GA4 collect endpoint on www.google.com in connect-src · Nov 2026
 - [#1938](https://github.com/hasadna/open-bus-map-search/pull/1938) Show a loading text instead of "No options" while selector options load · Nov 2026
 - [#1921](https://github.com/hasadna/open-bus-map-search/pull/1921) Keep typed digits in the date field when the date is out of range · Oct 2026
 
-<sub>31 merged pull requests across 5 projects · [All of them on GitHub →](https://github.com/search?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3ARoeeSivan%20-user%3ARoeeSivan&type=pullrequests)</sub>
+<sub>32 merged pull requests across 6 projects · [All of them on GitHub →](https://github.com/search?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3ARoeeSivan%20-user%3ARoeeSivan&type=pullrequests)</sub>
 <!-- OSS:END -->
 
 ---
