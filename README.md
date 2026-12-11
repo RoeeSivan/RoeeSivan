@@ -4,7 +4,7 @@
 
 **BSc Computer Science @ Reichman University (2024–2027) · Ramat HaSharon, Israel**
 
-Real-time 3D, full-stack web, and applied machine learning.
+Full-stack web, real-time 3D, and applied machine learning.
 Everything below is live, open source, or both.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/roee-sivan/)
@@ -16,18 +16,20 @@ Everything below is live, open source, or both.
 
 ## About
 
-I build things that ship. Over the past year: an open-world game built in both Unity 6 and
-Unreal Engine 5, a course-review platform used by 200+ students at my university, two browser
-games on Three.js and canvas, a computer-vision pipeline that analyses table tennis matches
-frame by frame, and a reinforcement-learning project that taught a quadruped robot to walk
-in simulation.
+I build things that ship. Over the past year I built and now run two production web platforms:
+Uni-Rate, a course-review platform used by 200+ students at my university, and the site behind
+AI For Students Israel, a community of 140+ students learning to use AI, where I am the lead
+developer. Alongside them: an open-world game built in both Unity 6 and Unreal Engine 5, two
+browser games on Three.js and canvas, a computer-vision pipeline that analyses table tennis
+matches frame by frame, and a reinforcement-learning project that taught a quadruped robot to
+walk in simulation.
 
 Three years in the IDF on the Patriot missile system, finishing as a commander. Since then,
 QA at Mindli and automation engineering at Agora, where I migrated a production test suite
 from the UI layer to the API layer.
 
-**Open to a part-time student software engineering role** alongside the degree, in real-time 3D,
-full-stack product work, or applied ML.
+**Open to a part-time student software engineering role** alongside the degree, in full-stack
+product work, real-time 3D, or applied ML.
 
 ---
 
@@ -69,9 +71,10 @@ full-stack product work, or applied ML.
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Drizzle](https://img.shields.io/badge/Drizzle%20ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT%20%2F%20OAuth%202.0-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT%20%2F%20OAuth%202.1-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
 **AI, ML & computer vision**
 
@@ -83,6 +86,7 @@ full-stack product work, or applied ML.
 ![Roboflow](https://img.shields.io/badge/Roboflow-6706CE?style=for-the-badge&logo=roboflow&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Workers AI](https://img.shields.io/badge/Cloudflare%20Workers%20AI-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
 **Tooling & delivery**
@@ -100,8 +104,9 @@ full-stack product work, or applied ML.
 
 | Project | What it is | Stack | Links |
 |---|---|---|---|
-| **The Block** | GTA-style open world, built in two engines: 220 C# scripts in Unity 6, then rebuilt in C++ and Blueprints in Unreal Engine 5.8. Started as a 175-module Three.js browser game. Four-mission campaign, six ways to get around. | Unity 6 · Unreal Engine 5 · C# · C++ · Three.js | [Trailer](https://youtu.be/5Pe71pj3xCA) · [Playable builds](https://drive.google.com/drive/folders/186tblV6VY5XPdYJDbw1Z-ARdQ-WxO-Du) · [Unity source](https://github.com/RoeeSivan/theblock-unity) |
 | **Uni-Rate** | Bilingual EN/HE course-review platform in production at Reichman University. Course ratings, AI summaries, prerequisite graphs, schedule planner. 200+ users. | Next.js 16 · Prisma · PostgreSQL · Gemini | [Live](https://www.uni-rate.com/) |
+| **AI For Students Israel** | The site behind a community of 140+ Israeli students learning to use AI, where I am the lead developer. A skills library tagged by degree, year and course, Hebrew and English with RTL, and an MCP server with its own OAuth 2.1 so AI apps can find and follow community skills. | Next.js 15 · Drizzle · PostgreSQL · MCP · Workers AI | [Live](https://www.ai-forstudents.com/) |
+| **The Block** | GTA-style open world, built in two engines: 220 C# scripts in Unity 6, then rebuilt in C++ and Blueprints in Unreal Engine 5.8. Started as a 175-module Three.js browser game. Four-mission campaign, six ways to get around. | Unity 6 · Unreal Engine 5 · C# · C++ · Three.js | [Trailer](https://youtu.be/5Pe71pj3xCA) · [Playable builds](https://drive.google.com/drive/folders/186tblV6VY5XPdYJDbw1Z-ARdQ-WxO-Du) · [Unity source](https://github.com/RoeeSivan/theblock-unity) |
 | **Neon Highway** | Three.js endless runner on a neon road — procedural track, GLB vehicles, particle system. Later reused as a gym environment for a neural net trained by genetic algorithm. | Three.js · WebGL · Python | [Play](https://neonhighway.vercel.app/) · [Code](https://github.com/RoeeSivan/Neon-highway) |
 | **Hasidic Tower** | Canvas 2D platformer you can play with your hands — webcam hand tracking via MediaPipe, running client-side in WASM, alongside keyboard and touch. | Canvas 2D · MediaPipe · WASM | [Play](https://hasidictower.vercel.app/) · [Code](https://github.com/RoeeSivan/hasidic-tower) |
 | **Table Tennis Analyzer** | CV pipeline that watches a match and reports on it: YOLOv8 pose tracking, ball speed in km/h, OCR scoreboard reading behind a monotonic-score validator. | Python · YOLOv8 · OpenCV · EasyOCR | [Video](https://youtu.be/HT1j_05tPi4) · [Code](https://github.com/RoeeSivan/Table-Tennis-Analyzer) |
