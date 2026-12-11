@@ -123,6 +123,7 @@ Merged contributions to projects maintained by other teams.
 - [#14744](https://github.com/wagtail/wagtail/pull/14744) Allow scoping Stimulus queryController to a root element · Oct 2026
 
 **[suitenumerique/docs](https://github.com/suitenumerique/docs)** · Real-time collaborative editor, part of France's La Suite numérique · ★ 17k
+- [#3085](https://github.com/suitenumerique/docs/pull/3085) Resize the page when the keyboard opens on Android · Dec 2026
 - [#3086](https://github.com/suitenumerique/docs/pull/3086) Show the keyboard selection of the sub-docs block · Dec 2026
 - [#3080](https://github.com/suitenumerique/docs/pull/3080) Keep the doc header when the editor fails to render · Dec 2026
 - [#3084](https://github.com/suitenumerique/docs/pull/3084) Label the pods of the backend cronjobs · Dec 2026
@@ -146,6 +147,7 @@ Merged contributions to projects maintained by other teams.
 - [#3064](https://github.com/llm-d/llm-d/pull/3064) Accept the empty bash fence the guide template documents · Dec 2026
 
 **[suitenumerique/meet](https://github.com/suitenumerique/meet)** · Video conferencing on LiveKit, part of France's La Suite numérique · ★ 2.5k
+- [#2007](https://github.com/suitenumerique/meet/pull/2007) Associate radio labels with their inputs · Dec 2026
 - [#2008](https://github.com/suitenumerique/meet/pull/2008) Announce the recording waiting-for-tracks message · Dec 2026
 - [#2006](https://github.com/suitenumerique/meet/pull/2006) Announce the full screen share warning · Dec 2026
 - [#1918](https://github.com/suitenumerique/meet/pull/1918) Improve the feedback page accessibility · Nov 2026
@@ -163,7 +165,7 @@ Merged contributions to projects maintained by other teams.
 - [#1938](https://github.com/hasadna/open-bus-map-search/pull/1938) Show a loading text instead of "No options" while selector options load · Nov 2026
 - [#1921](https://github.com/hasadna/open-bus-map-search/pull/1921) Keep typed digits in the date field when the date is out of range · Oct 2026
 
-<sub>32 merged pull requests across 6 projects · [All of them on GitHub →](https://github.com/search?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3ARoeeSivan%20-user%3ARoeeSivan&type=pullrequests)</sub>
+<sub>34 merged pull requests across 6 projects · [All of them on GitHub →](https://github.com/search?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3ARoeeSivan%20-user%3ARoeeSivan&type=pullrequests)</sub>
 <!-- OSS:END -->
 
 ---
