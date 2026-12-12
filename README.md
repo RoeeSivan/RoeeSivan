@@ -143,7 +143,7 @@ Merged contributions to projects maintained by other teams.
 - [#2775](https://github.com/suitenumerique/docs/pull/2775) Replace outdated AGPL mentions of BlockNote XL packages · Oct 2026
 - [#2771](https://github.com/suitenumerique/docs/pull/2771) Keep login and logout out of the service worker cache · Oct 2026
 
-**[llm-d/llm-d](https://github.com/llm-d/llm-d)** · State of the art inference performance with modern accelerators on Kubernetes · ★ 5.4k
+**[llm-d/llm-d](https://github.com/llm-d/llm-d)** · State of the art inference performance with modern accelerators on Kubernetes · ★ 5.5k
 - [#3064](https://github.com/llm-d/llm-d/pull/3064) Accept the empty bash fence the guide template documents · Dec 2026
 
 **[suitenumerique/meet](https://github.com/suitenumerique/meet)** · Video conferencing on LiveKit, part of France's La Suite numérique · ★ 2.5k
@@ -157,7 +157,7 @@ Merged contributions to projects maintained by other teams.
 - [#1806](https://github.com/suitenumerique/meet/pull/1806) Silence gitlint regex-style deprecation warning · Oct 2026
 - [#1804](https://github.com/suitenumerique/meet/pull/1804) Keep the admin panel in place when changing a setting · Oct 2026
 
-**[llm-d/llm-d-router](https://github.com/llm-d/llm-d-router)** · llm-d Router · ★ 506
+**[llm-d/llm-d-router](https://github.com/llm-d/llm-d-router)** · llm-d Router · ★ 507
 - [#4956](https://github.com/llm-d/llm-d-router/pull/4956) Apply proxyURL on multicluster metrics source · Dec 2026
 
 **[hasadna/open-bus-map-search](https://github.com/hasadna/open-bus-map-search)** · The purpose of the site is to improve the quality of public transportation in Israel by providing reliable information to journalists, citizens, transportation companies, and government officials in Israel. · ★ 103
