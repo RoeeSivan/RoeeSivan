@@ -157,7 +157,7 @@ Merged contributions to projects maintained by other teams.
 - [#1806](https://github.com/suitenumerique/meet/pull/1806) Silence gitlint regex-style deprecation warning · Oct 2026
 - [#1804](https://github.com/suitenumerique/meet/pull/1804) Keep the admin panel in place when changing a setting · Oct 2026
 
-**[llm-d/llm-d-router](https://github.com/llm-d/llm-d-router)** · llm-d Router · ★ 509
+**[llm-d/llm-d-router](https://github.com/llm-d/llm-d-router)** · llm-d Router · ★ 511
 - [#4956](https://github.com/llm-d/llm-d-router/pull/4956) Apply proxyURL on multicluster metrics source · Dec 2026
 
 **[hasadna/open-bus-map-search](https://github.com/hasadna/open-bus-map-search)** · The purpose of the site is to improve the quality of public transportation in Israel by providing reliable information to journalists, citizens, transportation companies, and government officials in Israel. · ★ 104
